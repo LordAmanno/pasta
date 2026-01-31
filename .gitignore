@@ -1,0 +1,29 @@
+# Build directories
+build/
+bin/
+lib/
+out/
+debug/
+release/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.ipch
+*.aps
+*.opensdf
+*.sdf
+*.cache
+*.pdb
+*.ilk
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+*.cmake
+Makefile
+
+# OS specific
+.DS_Store
+Thumbs.db
